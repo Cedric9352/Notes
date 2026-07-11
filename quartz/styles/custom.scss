@@ -1,3 +1,81 @@
 @use "./base.scss";
 
-// put your custom CSS here!
+// CFA note markers: use <span class="cfa-…">text</span>
+.cfa-error,
+.cfa-conclusion,
+.cfa-definition,
+.cfa-exam,
+.cfa-practice-pack,
+.cfa-mock {
+  border-radius: 0.25em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  font-weight: 600;
+  padding: 0.05em 0.22em;
+}
+
+// 易错点 / 反例
+.cfa-error {
+  background-color: rgba(220, 38, 38, 0.13);
+  color: #b91c1c;
+}
+
+// 结论 / 正向关系
+.cfa-conclusion {
+  background-color: rgba(5, 150, 105, 0.13);
+  color: #047857;
+}
+
+// 定义 / 分类 / 条件
+.cfa-definition {
+  background-color: rgba(37, 99, 235, 0.12);
+  color: #1d4ed8;
+}
+
+// 考试重点 / 高频考点
+.cfa-exam {
+  background-color: rgba(217, 119, 6, 0.16);
+  color: #b45309;
+}
+
+// CFA Institute Practice Pack 出现过
+.cfa-practice-pack {
+  background-color: rgba(126, 34, 206, 0.13);
+  color: #7e22ce;
+}
+
+// CFA Institute Mock Exam 出现过
+.cfa-mock {
+  background-color: rgba(13, 148, 136, 0.15);
+  color: #0f766e;
+}
+
+[saved-theme="dark"] .cfa-error {
+  background-color: rgba(252, 165, 165, 0.18);
+  color: #fca5a5;
+}
+
+[saved-theme="dark"] .cfa-conclusion {
+  background-color: rgba(110, 231, 183, 0.16);
+  color: #6ee7b7;
+}
+
+[saved-theme="dark"] .cfa-definition {
+  background-color: rgba(147, 197, 253, 0.17);
+  color: #93c5fd;
+}
+
+[saved-theme="dark"] .cfa-exam {
+  background-color: rgba(253, 186, 116, 0.17);
+  color: #fdba74;
+}
+
+[saved-theme="dark"] .cfa-practice-pack {
+  background-color: rgba(216, 180, 254, 0.17);
+  color: #d8b4fe;
+}
+
+[saved-theme="dark"] .cfa-mock {
+  background-color: rgba(94, 234, 212, 0.16);
+  color: #5eead4;
+}
